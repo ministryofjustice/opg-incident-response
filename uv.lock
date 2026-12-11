@@ -382,15 +382,15 @@ wheels = [
 
 [[package]]
 name = "flake8-bugbear"
-version = "26.11.16"
+version = "26.11.22"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
     { name = "flake8" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2d/7c/f741c69628b61a648cd587b9a28e870251401eaddfe8fbfd19d64f2921ac/flake8_bugbear-26.11.16.tar.gz", hash = "sha256:a9c141dfad5f1b97e41d2d76360ebfc41072f1c7005e97db53ed700e0c292f82", size = 140088, upload-time = "2026-11-16T02:41:09.587Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/26/b4/2d6c97486396d8ab985537ce01de9048cff21b6c3f9d0029d261e1017132/flake8_bugbear-26.11.22.tar.gz", hash = "sha256:df1a764570a3047deb99c6c1309679277815ef48d7c9dada7e04973e2b327a10", size = 148709, upload-time = "2026-11-22T14:25:52.305Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/04/4e/ded08c5e67cdd258bf7ca727a8a970e29d07f739e69db056afb3dce411de/flake8_bugbear-26.11.16-py3-none-any.whl", hash = "sha256:7259ebf6fcd7ec78e0e997325ee0922952468f190e2f284dfec6e915bcc45c2e", size = 62343, upload-time = "2026-11-16T02:41:08.284Z" },
+    { url = "https://files.pythonhosted.org/packages/46/ba/da7d4108baed185aecfc0c8cc8e64b2964f92a1897d3310b79c168ac94d3/flake8_bugbear-26.11.22-py3-none-any.whl", hash = "sha256:bc10d62be1dc512dc7825ee34c20492425370b209e47fb09a1dedd29eba49aca", size = 65763, upload-time = "2026-11-22T14:25:51.217Z" },
 ]
 
 [[package]]
@@ -609,11 +609,11 @@ wheels = [
 
 [[package]]
 name = "justhtml"
-version = "3.17.1"
+version = "3.18.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/1d/44/9aa491139db1e708b2bbe971d0d39e75267e96b7813e72cc80e7b9242dca/justhtml-3.17.1.tar.gz", hash = "sha256:6cd82e832562dc4e1bfaa4ec605ea7bbb3abd9d7862ad93e45b2d2972d3f3088", size = 986209, upload-time = "2026-11-14T10:37:53.796Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ff/0b/d51d0c0c01ed77ceca71bfffd7ebb757469df330a5693fb6a90dc03e6d0c/justhtml-3.18.0.tar.gz", hash = "sha256:6d6b3fac20001b96635aab91e71362d0269083b714f016957f4a032e69e4ffe5", size = 989768, upload-time = "2026-11-23T13:22:54.445Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/46/f5/1464ed99b632f2497a1a4bd32df72965914b37611007ab9e00f084a022ff/justhtml-3.17.1-py3-none-any.whl", hash = "sha256:91f9840a44231cbf5af8fa420d5a8b80635c5d77b9c897a4b22a9c78b93d44e3", size = 177383, upload-time = "2026-11-14T10:37:51.93Z" },
+    { url = "https://files.pythonhosted.org/packages/28/cb/a2a5ec4e0fcf0ef273637f91436a6a87e1a525674bed8ae493dd35cf99cd/justhtml-3.18.0-py3-none-any.whl", hash = "sha256:d5195382c7bd3b0607bb400f98e6d27ab31baf2d412739c772128374714808a8", size = 178652, upload-time = "2026-11-23T13:22:52.664Z" },
 ]
 
 [[package]]
@@ -707,13 +707,13 @@ requires-dist = [
     { name = "emoji-data-python", specifier = "==1.6.0" },
     { name = "gunicorn", specifier = "==27.0.1" },
     { name = "jsonfield", specifier = ">=2.0.2" },
-    { name = "justhtml", specifier = "==3.17.1" },
+    { name = "justhtml", specifier = "==3.18.0" },
     { name = "psycopg2-binary", specifier = "==2.9.13" },
     { name = "pypd", specifier = "==1.1.0" },
     { name = "python-dotenv", specifier = "==1.2.4" },
     { name = "python-slugify", specifier = ">=1.2.6" },
     { name = "slack-sdk", specifier = ">=3.48.0" },
-    { name = "social-auth-app-django", specifier = "==8.1.0" },
+    { name = "social-auth-app-django", specifier = "==8.2.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -723,7 +723,7 @@ dev = [
     { name = "faker", specifier = ">=2.0.0" },
     { name = "flake8", specifier = "==7.5.0" },
     { name = "flake8-black", specifier = "==0.5.0" },
-    { name = "flake8-bugbear", specifier = "==26.11.16" },
+    { name = "flake8-bugbear", specifier = "==26.11.22" },
     { name = "flake8-builtins", specifier = "==3.2.0" },
     { name = "flake8-coding", specifier = "==1.3.2" },
     { name = "flake8-comprehensions", specifier = "==3.17.0" },
@@ -737,7 +737,7 @@ dev = [
     { name = "pep8", specifier = "==1.7.1" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-django", specifier = "==4.14.0" },
-    { name = "pytest-env", specifier = "==1.8.6" },
+    { name = "pytest-env", specifier = "==1.9.0" },
     { name = "pytest-mock", specifier = "==3.17.0" },
     { name = "pytest-randomly", specifier = "==5.1.0" },
     { name = "pytest-sugar", specifier = "==1.1.1" },
@@ -909,15 +909,15 @@ wheels = [
 
 [[package]]
 name = "pytest-env"
-version = "1.8.6"
+version = "1.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pytest" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c6/0b/68d9ba18cf4fd7690d9833b54d96b281411733df3b8b875c9be163ef0e85/pytest_env-1.8.6.tar.gz", hash = "sha256:2bfa4c2f911b6e8239291dd4652a4547dbf6a44050942e12eea300204b168162", size = 59367, upload-time = "2026-11-17T23:16:07.993Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2b/5f/43354bad22eb548a002d9abcf578615946398f5a4d0b78ad92622737faf3/pytest_env-1.9.0.tar.gz", hash = "sha256:bac832a14b567ea025be79bd982c64785156b2475a5e416b7f6f561576a6d2e7", size = 67091, upload-time = "2026-12-04T17:31:54.133Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5c/5f/1d806c209ccf2f65369e234ea0d55824d40f98c0d1671da2eaf92753c56f/pytest_env-1.8.6-py3-none-any.whl", hash = "sha256:11f3b45cddb4b03fce83ef0b9661f50e9ffdac93581e86d8a88a1a4d1c85587d", size = 63384, upload-time = "2026-11-17T23:16:06.665Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/d8/37245e20cc69a9457d51c5e7e9e37a2bcefcfc5acc331ba9544bafb1b800/pytest_env-1.9.0-py3-none-any.whl", hash = "sha256:f2796e8ec046074b90d97114246f511a3b70bd1611685f7d08d657eaa14b4669", size = 66620, upload-time = "2026-12-04T17:31:52.917Z" },
 ]
 
 [[package]]
@@ -1069,21 +1069,21 @@ wheels = [
 
 [[package]]
 name = "social-auth-app-django"
-version = "8.1.0"
+version = "8.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "django" },
     { name = "social-auth-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/56/7a/489f8cbea2d62812cf87cfd65ad127fe3de083d502555ddc24cd614cc539/social_auth_app_django-8.1.0.tar.gz", hash = "sha256:df67120883ca1cbeb71843159b042ac82f719d4f777082a350ad94e4b3f74811", size = 101874, upload-time = "2026-11-12T14:58:15.243Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e7/19/2e9357fe1f0b03a73ef970f4dd7713f41060fb8fb6d798162164733ef37d/social_auth_app_django-8.2.0.tar.gz", hash = "sha256:0fa6809863a821904e5c104e72e30eb8c9ff48720a97c341deb3e29a04122822", size = 108093, upload-time = "2026-11-27T09:45:09.901Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a2/bc/90fb8ba368a95e25110e2d0edc6f419eeb276e3b7b7ac193759fa73a8faa/social_auth_app_django-8.1.0-py3-none-any.whl", hash = "sha256:13e98c1588a1e8f706facb6d28f6db2b83d336ffb9f9161136850bbc4688a8d6", size = 54502, upload-time = "2026-11-12T14:58:13.863Z" },
+    { url = "https://files.pythonhosted.org/packages/c2/d0/4ea3d7f4ad190add4b7a71098e1d16604d0d0fcd69b1f243fea1f2fd9382/social_auth_app_django-8.2.0-py3-none-any.whl", hash = "sha256:d150314d6d5758ca6eeb30567420c26b0f22fbd6dcf156b99fdceb072ecfa0c0", size = 56490, upload-time = "2026-11-27T09:45:08.599Z" },
 ]
 
 [[package]]
 name = "social-auth-core"
-version = "7.2.0"
+version = "7.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -1094,9 +1094,9 @@ dependencies = [
     { name = "requests" },
     { name = "requests-oauthlib" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2c/fd/f2c7859cb0f3580f3842d713b76d614fbe2292dc4cfcdacb9db403ca5751/social_auth_core-7.2.0.tar.gz", hash = "sha256:43dc6ea460ac4aae0b16c51c3082bd892abb27a0601587ca770ef7b7dcf62943", size = 489575, upload-time = "2026-11-12T10:36:27.609Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/51/12/edc0beae4654c060aa411fdfbfb2eb18f1aa5a5d7cd2e8fbef267b2ed4cd/social_auth_core-7.4.0.tar.gz", hash = "sha256:6c0d0f7bc86d77ff45f3510c09e900d720ca4409665092d7a7677e3c4bed16de", size = 545006, upload-time = "2026-12-10T10:08:02.363Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/44/1f5e2fb0dfe17e4b4918ebe41a60b5446c594d41691bd5ec7bace61ab62c/social_auth_core-7.2.0-py3-none-any.whl", hash = "sha256:56c950226ff67253aa3b21d16165d977015b61c77839c1a59f1f55e10e4a032a", size = 317297, upload-time = "2026-11-12T10:36:25.945Z" },
+    { url = "https://files.pythonhosted.org/packages/ed/27/d21fd93fcd5ba99eacdea687810dc4cc1d74dfb1d8aec3be755113877aa9/social_auth_core-7.4.0-py3-none-any.whl", hash = "sha256:d69ed4b0d3d5396dc5dc6c1b21c413c53a1ce11144911b2cbc096661f171b5a5", size = 337142, upload-time = "2026-12-10T10:08:00.828Z" },
 ]
 
 [[package]]
