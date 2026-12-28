@@ -1,4 +1,5 @@
 import logging
+import re
 
 import emoji_data_python
 from django import template
@@ -9,6 +10,21 @@ from response.slack.reference_utils import slack_to_human_readable
 register = template.Library()
 
 logger = logging.getLogger(__name__)
+
+
+@register.filter
+def timeline_blocks(value):
+    """Split a pinned message into prose and fenced code before Slack formatting."""
+    parts = re.split(r"```(.*?)```", value, flags=re.DOTALL)
+    for index, text in enumerate(parts):
+        is_code = index % 2 == 1
+        if is_code:
+            # Undo Slack's three escapes once. Django will escape the code for HTML.
+            text = text.replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+        elif len(parts) > 1:
+            text = text.strip()
+        if text:
+            yield is_code, text
 
 
 @register.filter

@@ -119,7 +119,13 @@
                     </p>
 
                     <div class="moj-timeline__description">
-                        <p>{{ event.text | unslackify | slack_format | safe }}</p>
+                        {% for is_code, text in event.text|timeline_blocks %}
+                            {% if is_code %}
+                                <pre><code>{{ text }}</code></pre>
+                            {% else %}
+                                <p>{{ text | unslackify | slack_format | safe }}</p>
+                            {% endif %}
+                        {% endfor %}
                     </div>
                 </div>
                 {% endfor %}
