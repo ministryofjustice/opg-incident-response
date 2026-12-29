@@ -1,5 +1,5 @@
-@forward "node_modules/govuk-frontend/dist/govuk" with (
+@forward "pkg:govuk-frontend/dist/govuk" with (
   $govuk-assets-path: "/static/assets/",
   $govuk-images-path: "/static/assets/images/"
 );
-@forward "node_modules/@ministryofjustice/frontend/moj/all";
+@forward "pkg:@ministryofjustice/frontend/moj/all";
